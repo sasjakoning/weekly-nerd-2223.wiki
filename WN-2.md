@@ -9,8 +9,7 @@ Deanna's presentation was all about the cooperation between design and developme
 - You'll mostly end up working in already existing projects. This means that you'll have to learn how to work with other people's code and how to work with a codebase that you didn't create yourself.
 - generally, school is more up to date when it comes to the latest technologies compared to most companies.
 
-
-<!-- meer schrijven -->
+Deanna also showed us a couple of examples of her work and how handoffs work within the company. She emphasized the importance of good communication between designers and developers. Especially when it comes to conventions around design systems and naming.
 
 <br>
 
