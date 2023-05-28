@@ -12,10 +12,9 @@ Deanna's presentation was all about the cooperation between design and developme
 - generally, school is more up to date when it comes to the latest technologies compared to most companies.
 
 
-<!-- meer schrijven -->
-
 <br>
 
+Generally, Deanna's talk was very interesting and informative. It was nice to hear about her experiences after graduating and how she managed to find a job in the field of development.
 
 ### Written notes
 
