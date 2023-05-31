@@ -1,5 +1,7 @@
 # Deanna Bosschert
 
+> Wednesday 22-02-2023
+
 Wednesday 22-02-2023 we attended a guest talk held by Deanna Bosschert. Deanna is a developer working at the company [Software Bastards](https://www.softwarebastards.nl/). 
 
 Deanna's presentation was all about the cooperation between design and development and her experiences after graduating from Communication and Multimedia Design. She mentioned a couple of main take aways when it comes to work vs school:
@@ -13,6 +15,7 @@ Deanna also showed us a couple of examples of her work and how handoffs work wit
 
 <br>
 
+Generally, Deanna's talk was very interesting and informative. It was nice to hear about her experiences after graduating and how she managed to find a job in the field of development.
 
 ### Written notes
 
