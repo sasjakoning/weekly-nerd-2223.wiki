@@ -80,4 +80,7 @@ The goal is to make it unnecessary to reinvent built-in UI controls through the 
 
 ## Written notes
 
-| ![](images/hidde-1.png) | ![](images/hidde-2.png) | ![](images/hidde-3.png) | ![](images/hidde-4.png) | ![](images/hidde-5.png) | ![](images/hidde-6.png) |
+|   |   |   |
+| - | - | - |
+| ![](images/hidde-1.png) | ![](images/hidde-2.png) | ![](images/hidde-3.png) |
+| ![](images/hidde-4.png) | ![](images/hidde-5.png) | ![](images/hidde-6.png) |

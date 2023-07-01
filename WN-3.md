@@ -24,4 +24,6 @@ He also gave us a few tips on finding internships#️⃣
 
 ## Written notes
 
+|   |   |
+| - | - |
 | ![](images/chazz-1.png) | ![](images/chazz-2.png) |

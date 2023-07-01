@@ -21,4 +21,6 @@ These were only a few of the several demo's he showed us. Afterwards he explaine
 
 ## Written notes
 
+|   |   |   |
+| - | - | - |
 | ![](images/niels-1.png) | ![](images/niels-2.png) | ![](images/niels-3.png) |

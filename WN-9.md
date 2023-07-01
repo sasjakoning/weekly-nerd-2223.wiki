@@ -32,4 +32,6 @@ To facilitate user-to-user connections, Brian utilized "webRTC," which allows fo
 
 ## Written notes
 
+|   |   |   |
+| - | - | - |
 | ![](images/brian-1.png) | ![](images/brian-2.png) | ![](images/brian-3.png) |

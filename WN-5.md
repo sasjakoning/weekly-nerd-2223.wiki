@@ -29,4 +29,7 @@ Aaron Gustafson's talk emphasized the need to adapt to the challenges of web des
 
 ## Written notes
 
-| ![](images/aaron-1.png) | ![](images/aaron-2.png) | ![](images/aaron-3.png) | ![](images/aaron-4.png) | ![](images/aaron-5.png) | ![](images/aaron-6.png) |
+|   |   |   |
+| - | - | - |
+| ![](images/aaron-1.png) | ![](images/aaron-2.png) | ![](images/aaron-3.png) |
+| ![](images/aaron-4.png) | ![](images/aaron-5.png) | ![](images/aaron-6.png) |

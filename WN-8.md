@@ -57,4 +57,6 @@ Resources to Explore:
 
 ## Written notes
 
+|   |   |   |   |
+| - | - | - | - |
 | ![](images/servin-1.png) | ![](images/servin-2.png) | ![](images/servin-3.png) | ![](images/servin-4.png) |

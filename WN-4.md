@@ -30,4 +30,6 @@ Cyd also gave us a few tips on how to make websites more accessible:
 
 ## Written notes
 
+|   |   |   |
+| - | - | - |
 | ![](images/cyd-1.png) | ![](images/cyd-2.png) | ![](images/cyd-3.png) |
