@@ -18,3 +18,7 @@ He also used the bluetooth API to open and close a robotic flower which he made.
 Another interesting demo he showed us was connecting a receipt printing device to his computer which he used to print an image taken by his webcam.
 
 These were only a few of the several demo's he showed us. Afterwards he explained how it really isn't that difficult to use these APIs and that they are available in most browsers. He also mentioned that the WebUSB API is currently only available in Chrome and Edge.
+
+## Written notes
+
+| ![](images/niels-1.png) | ![](images/niels-2.png) | ![](images/niels-3.png) |

@@ -29,3 +29,7 @@ Brian utilized "Ready Player Me," a free service that enables users to create 3D
 To establish the connection between the environment and the VR headset, Brian employed "WebXR." Next.js was used to develop the website and the immersive environment.
 
 To facilitate user-to-user connections, Brian utilized "webRTC," which allows for peer-to-peer connections. Peer.js was also employed to simplify the connection process.
+
+## Written notes
+
+| ![](images/brian-1.png) | ![](images/brian-2.png) | ![](images/brian-3.png) |

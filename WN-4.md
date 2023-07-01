@@ -27,3 +27,7 @@ Cyd also gave us a few tips on how to make websites more accessible:
 - Always add alt texts!
 - Try to use native scrolling if possible. 
 - Respect user preferences
+
+## Written notes
+
+| ![](images/cyd-1.png) | ![](images/cyd-2.png) | ![](images/cyd-3.png) |

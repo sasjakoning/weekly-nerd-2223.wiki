@@ -26,3 +26,7 @@ His framework for designers included:
 8. **Embrace an iterative design process.**
 
 Aaron Gustafson's talk emphasized the need to adapt to the challenges of web design, acknowledging the diverse landscape of devices, user behaviors, network conditions, and accessibility requirements. Designing with empathy, embracing constraints, and employing progressive enhancement can lead to more resilient and inclusive web experiences.
+
+## Written notes
+
+| ![](images/aaron-1.png) | ![](images/aaron-2.png) | ![](images/aaron-3.png) | ![](images/aaron-4.png) | ![](images/aaron-5.png) | ![](images/aaron-6.png) |

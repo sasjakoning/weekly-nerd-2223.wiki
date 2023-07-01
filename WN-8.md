@@ -54,3 +54,7 @@ Resources to Explore:
 - SimonDev (advanced tutorials)
 - The Book of Shaders
 - Three.js examples (open-source code)
+
+## Written notes
+
+| ![](images/servin-1.png) | ![](images/servin-2.png) | ![](images/servin-3.png) | ![](images/servin-4.png) |

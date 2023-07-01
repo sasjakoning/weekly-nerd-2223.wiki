@@ -77,3 +77,7 @@ The goal is to make it unnecessary to reinvent built-in UI controls through the 
 - Focuses on accessibility, privacy, and security
 - Involves diverse industries and stakeholders
 - Aims to create stable and interoperable standards.
+
+## Written notes
+
+| ![](images/hidde-1.png) | ![](images/hidde-2.png) | ![](images/hidde-3.png) | ![](images/hidde-4.png) | ![](images/hidde-5.png) | ![](images/hidde-6.png) |
