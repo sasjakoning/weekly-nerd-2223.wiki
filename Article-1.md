@@ -1,8 +1,6 @@
-# Using Rive to create animations for the web
+# Using Rive To Create Animations For The Web
 
 ## Introduction
-
-[Include a brief introduction to the topic of your article. Hook the reader and provide context for the content that follows.]
 
 Ever since I've started designing and developing for the web, I've been enamored with the idea of creating animations for the web. I've always been fascinated by the idea of bringing art and design to life be it through 2D frame by frame, tweening, bone-based animation, or 3D animation.
 
@@ -38,27 +36,15 @@ Rive is a relatively new player in the animation game. It was originally founded
 
 [Rive.app](https://rive.app/blog/rive-as-a-lottie-alternative)
 
+## Which one should I use?
 
-## Section 2: Heading
+Which tool you should use depends on your needs. If you're looking to create simple animations like hover states, loading animations, and more, CSS is the way to go. If you're looking to create more complex animations, Lottie and Rive are great options. 
 
-[Move on to the next section of your article. Follow the same structure as before, providing valuable information and insights.]
+In the end I'd say it's a matter of personal preference.
 
-### Subheading 1
+## Sources
 
-[Elaborate on the topic discussed in Section 2. Use relevant examples, anecdotes, or quotes to engage the reader.]
-
-### Subheading 2
-
-[Continue exploring the subtopics or points related to this section. Ensure there is a logical flow and clear transitions between paragraphs.]
-
-## Conclusion
-
-[Summarize the main points discussed in the article. Reinforce the key takeaways and leave the reader with a final thought or call to action.]
-
-## Additional Resources
-
-[Provide a list of relevant resources, such as books, articles, websites, or further reading material, that readers can explore to dive deeper into the subject.]
-
----
-
-Remember to replace the placeholders in square brackets with your actual content. Use appropriate headings, formatting, and Markdown syntax to enhance the readability of your article. Happy writing!
+- [Rive.app](https://rive.app/)
+- [Rive.app Blog](https://rive.app/blog/)
+- [LottieFiles](https://lottiefiles.com/)
+- My giant brain
