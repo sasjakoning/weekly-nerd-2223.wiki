@@ -17,5 +17,5 @@
 ## Articles
 * [🤓 Article 1](https://github.com/sasjakoning/weekly-nerd-2223/wiki/Article-1)
 * [🤓 Article 2](https://github.com/sasjakoning/weekly-nerd-2223/wiki/Article-2)
-* [🤓 Article 3](https://github.com/sasjakoning/weekly-nerd-2223/wiki/Article-4)
+* [🤓 Article 3](https://github.com/sasjakoning/weekly-nerd-2223/wiki/Article-3)
 
